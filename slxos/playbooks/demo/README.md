@@ -2,7 +2,7 @@
 
 This is a more complex set of plays, designed to configure multiple elements on multiple devices.
 
-For a simple leaf-spine network of two leafs and one spine, it will do the following:
+For a simple leaf-spine network of two leaves and one spine, it will do the following:
 
 * Set device hostnames
 * Set NTP and timezone

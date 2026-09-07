@@ -232,7 +232,7 @@ S1
 ```
 ### Creating and configuring the Variable file
 
-Ansible uses a combination of a "hosts" file and a "group_vars" directory to pull variables per host group and run Ansible plays/tasks against hosts. Here we are declaring all the varibles in a single file called "all_exos.yaml" under "group_vars" directory.
+Ansible uses a combination of a "hosts" file and a "group_vars" directory to pull variables per host group and run Ansible plays/tasks against hosts. Here we are declaring all the variables in a single file called "all_exos.yaml" under "group_vars" directory.
 
 >NOTE: The name of the file has to be same as the group name in inventory file or else ansible will not be able to pick up the file during runtime
 
